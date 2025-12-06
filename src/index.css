@@ -1,0 +1,7 @@
+/* importa estilos de navegador  */
+@tailwind base;
+/* importa las clases preconstruidas de tailwind */
+@tailwind components;
+/* importa las utilidades de tailwind */
+@tailwind utilities;
+
